@@ -31,6 +31,7 @@ body section{
     max-width: 800px;
     margin: 0 auto;
     width: 100%;
+    scroll-margin-top: 200px;
 }
 body .container{
     border: 2px solid var(--secondary-color);
