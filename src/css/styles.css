@@ -1,0 +1,124 @@
+:root{
+    --main-color: #433A3F;
+    --font-color: #FCFAFA;
+    --secondary-color: #3D5A6C;
+    --light-secondary-color: #A4B8C4;
+    --lighter-secondary-color: #C8D3D5;
+
+    --lighttheme-main-color: #FCFAFA;
+    --lighttheme-font-color: #433A3F;
+    --lighttheme-secondary-color: #519872;
+    --lighttheme-lighter-secondary-color: #A4B494;
+    --lighttheme-light-secondary-color: #BEC5AD;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html{
+    background-color: var(--main-color);
+    color: var(--font-color);
+}
+
+body{
+    position: relative;
+    padding-top: 200px;
+    padding-bottom: 200px;
+}
+body section{
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+}
+body .container{
+    border: 2px solid var(--secondary-color);
+    box-shadow: 2px 2px var(--light-secondary-color);
+    border-radius: 10px;
+    padding: 2%;
+    margin: 2%;
+}
+
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: var(--secondary-color);
+    display: flex;
+    flex-direction: column;
+}
+
+#banner{
+    width: 100%;
+    color: var(--font-color);
+}
+#banner h1{
+    margin: 0;
+    padding: 20px 0 20px;
+    font-size: 2.5em;
+    text-align: center;
+}
+
+nav{
+    position: static;
+    right: 0;
+    bottom: 0;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: right;
+}
+nav ul li:last-child{
+    border-right: 4px solid var(--font-color);
+}
+nav ul li{
+    border-left: 4px solid var(--font-color);
+}
+nav ul li a{
+      display: block;
+      text-decoration: none;
+      color: var(--font-color);
+      font-size: 1.5em;
+      text-align: center;
+      padding: 5px 4vw;
+}
+nav ul li a:hover{
+    color: var(--light-secondary-color);
+}
+
+#profileImage{
+    position: absolute;
+    left: 20px;
+    top: 20px;
+}
+#profileImage img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: var(--light-secondary-color);
+    border: 4px solid var(--light-secondary-color);
+    object-fit: cover;
+}
+#profileImage img:hover{
+    box-shadow: 4px 4px var(--lighter-secondary-color);
+}
+
+#talenkennis .skillsContainer{
+    width: 100%;
+    background-color: var(--main-color);
+    border: 1px solid var(--font-color);
+    border-radius: 5px;
+}
+#talenkennis .skillsContainer .skills {
+    color: white;
+    border-radius: 5px;
+    height: 10px;
+}
+#talenkennis .nl { width: 100%; background-color: var(--light-secondary-color); }
+#talenkennis .en { width: 90%; background-color: var(--light-secondary-color); }
+#talenkennis .fr { width: 40%; background-color: var(--light-secondary-color); }
