@@ -129,7 +129,40 @@ nav ul li a:hover{
     color: white;
     border-radius: 5px;
     height: 10px;
+    var(--light-secondary-color);
 }
-#talenkennis .nl { width: 100%; background-color: var(--light-secondary-color); }
-#talenkennis .en { width: 90%; background-color: var(--light-secondary-color); }
-#talenkennis .fr { width: 40%; background-color: var(--light-secondary-color); }
+#talenkennis .nl { width: 100%; }
+#talenkennis .en { width: 90%; }
+#talenkennis .fr { width: 40%; }
+
+footer{
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background-color: var(--font-color);
+    color: var(--main-color);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+footer div{
+    flex: 1;
+    text-align: center;
+}
+footer .left{
+    text-align: left;
+}
+footer .right{
+    text-align: right;
+}
+footer .right a{
+    background-color: var(--secondary-color);
+    color: var(--font-color);
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid var(--main-color);
+}
+footer .right a:hover{
+    background-color: var(--light-secondary-color);
+}
